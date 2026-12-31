@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Word Lab: from word parts to a discovery</title>
+  <desc id="desc">Astro, a combining form for star, and nomy, a combining form for a system of knowledge, come together to make astronomy.</desc>
+  <rect width="960" height="540" fill="#153b36"/>
+  <rect x="22" y="22" width="916" height="496" rx="28" fill="none" stroke="#719b90" stroke-width="2"/>
+  <g fill="#c5e3d5" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="3">
+    <text x="480" y="71" text-anchor="middle">THE ENCOUNTER</text>
+  </g>
+  <g fill="#24554b" stroke="#86b7a5" stroke-width="2">
+    <rect x="90" y="110" width="340" height="171" rx="24"/>
+    <rect x="530" y="110" width="340" height="171" rx="24"/>
+  </g>
+  <g fill="#f9f6dc" font-family="Georgia, 'Times New Roman', serif" font-size="69" text-anchor="middle">
+    <text x="260" y="195">astro–</text>
+    <text x="700" y="195">–nomy</text>
+    <text x="480" y="211" font-size="54">+</text>
+  </g>
+  <g fill="#d6eae1" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle">
+    <text x="260" y="240">star or celestial body</text>
+    <text x="700" y="240">system of knowledge</text>
+  </g>
+  <path d="M260 296v19h440v-19M480 315v34m-12-12 12 12 12-12" fill="none" stroke="#86b7a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="480" y="421" fill="#fff7d8" font-family="Georgia, 'Times New Roman', serif" font-size="78" text-anchor="middle">astronomy</text>
+  <rect x="337" y="447" width="286" height="41" rx="10" fill="#e2f3e6"/>
+  <path d="m356 467 7 7 13-15" fill="none" stroke="#08664e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="491" y="474" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#08664e" text-anchor="middle">Listed in reference</text>
+</svg>
