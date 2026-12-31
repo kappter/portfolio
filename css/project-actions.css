@@ -1,0 +1,155 @@
+/* Shared Projects gallery actions.
+   The theme stylesheet may change, but this component loads after it. */
+#projects .project-gallery {
+    --project-primary-bg: #52643b;
+    --project-primary-hover: #435332;
+    --project-primary-text: #fff;
+    --project-secondary-bg: #f5f5f0;
+    --project-secondary-hover: #e8ebdf;
+    --project-secondary-text: #182019;
+    --project-action-border: #8a9587;
+    --project-focus: #52643b;
+    align-items: stretch;
+}
+
+html[data-theme="dark"] #projects .project-gallery {
+    --project-primary-bg: #a0b285;
+    --project-primary-hover: #b3c29a;
+    --project-primary-text: #141b12;
+    --project-secondary-bg: #30372b;
+    --project-secondary-hover: #3f4c36;
+    --project-secondary-text: #f6f7f1;
+    --project-action-border: #8d9a82;
+    --project-focus: #a0b285;
+}
+
+/* Favor each active theme's own accent and surface colors while keeping
+   dark-on-light and light-on-dark action text readable. Older engines get
+   the accessible fixed-color fallbacks above. */
+@supports (color: color-mix(in srgb, white, black)) {
+    #projects .project-gallery {
+        --project-primary-bg: color-mix(in srgb, var(--accent-color, #607d3b) 72%, #101510);
+        --project-primary-hover: color-mix(in srgb, var(--accent-color, #607d3b) 57%, #101510);
+        --project-secondary-bg: color-mix(in srgb, var(--card-bg, #fff) 84%, #fff);
+        --project-secondary-hover: color-mix(in srgb, var(--accent-color, #607d3b) 12%, #fff);
+        --project-action-border: color-mix(in srgb, var(--accent-color, #607d3b) 65%, var(--border-color, #888));
+        --project-focus: var(--project-primary-bg);
+    }
+    html[data-theme="dark"] #projects .project-gallery {
+        --project-primary-bg: color-mix(in srgb, var(--accent-color, #829465) 82%, #fff);
+        --project-primary-hover: color-mix(in srgb, var(--accent-color, #829465) 67%, #fff);
+        --project-secondary-bg: color-mix(in srgb, var(--card-bg, #30372b) 45%, #101510);
+        --project-secondary-hover: color-mix(in srgb, var(--accent-color, #829465) 20%, #101510);
+        --project-action-border: color-mix(in srgb, var(--accent-color, #829465) 58%, #778077);
+        --project-focus: var(--project-primary-bg);
+    }
+}
+
+/* Only the group, not individual links, absorbs extra card height.
+   The Retro theme previously imposed a hard 560px height; let longer
+   cards accommodate their actions instead of hiding them. */
+#projects .project-gallery > .project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-self: stretch;
+    min-width: 0;
+    height: auto;
+    max-height: none;
+}
+
+#projects .project-gallery > .project-card > h3,
+#projects .project-gallery > .project-card > p {
+    max-height: none;
+    overflow: visible;
+}
+
+#projects .project-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    flex: 0 0 auto;
+    align-self: stretch;
+    margin-top: auto;
+    padding-top: 12px;
+    min-width: 0;
+}
+
+/* Deliberately override the old theme rules, including Retro's important
+   foreground color; do not affect links outside the gallery. */
+#projects .project-actions > .project-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 10px;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 9px 13px;
+    border: 1px solid var(--project-action-border);
+    border-radius: max(6px, var(--radius-md, 6px));
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.35;
+    text-align: left;
+    text-transform: none;
+    text-decoration: none;
+    background: var(--project-secondary-bg);
+    color: var(--project-secondary-text) !important;
+    box-shadow: none;
+    transform: none;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+}
+
+#projects .project-action-label {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#projects .project-action-icon {
+    font: 600 15px/1 system-ui, sans-serif;
+    opacity: .8;
+    justify-self: end;
+}
+
+#projects .project-actions > .project-link--primary,
+#projects .project-actions > .project-link--primary:visited {
+    background: var(--project-primary-bg);
+    border-color: var(--project-primary-bg);
+    color: var(--project-primary-text) !important;
+    font-weight: 700;
+}
+
+#projects .project-actions > .project-link--primary:hover {
+    background: var(--project-primary-hover);
+    border-color: var(--project-primary-hover);
+    color: var(--project-primary-text) !important;
+    text-decoration: none;
+}
+
+#projects .project-actions > .project-link--secondary:hover {
+    background: var(--project-secondary-hover);
+    color: var(--project-secondary-text) !important;
+    text-decoration: none;
+}
+
+#projects .project-actions > .project-link:focus-visible {
+    outline: 2px solid var(--project-focus);
+    outline-offset: 3px;
+    text-decoration: none;
+}
+
+@media (max-width: 580px) {
+    #projects .project-gallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #projects .project-actions > .project-link {
+        transition: none;
+    }
+}
