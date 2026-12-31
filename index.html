@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700&family=Cinzel:wght@400;700&display=swap">
     <link id="theme-stylesheet" rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/current-work.css">
+    <link rel="stylesheet" href="css/project-actions.css?v=1">
 </head>
 <body>
     <nav class="navbar">
@@ -133,6 +134,23 @@
 
         <script>
             const NOW_ITEMS = [
+{
+    "type": "photo",
+    "title": "KappStudy Learning Journey",
+    "badge": "Guided Learning · Prototype",
+    "image": "images/kappstudy-journey.png",
+    "text": "Teacher and learners agree on one concept set. Recognize, practice, recall, and discover. Next: evidence-based assessment readiness.",
+    "links": [
+        {
+            "label": "Watch Journey",
+            "url": "https://kappter.github.io/KappType/learn/journey.html"
+        },
+        {
+            "label": "Workspace",
+            "url": "https://kappter.github.io/KappType/learn/"
+        }
+    ]
+},
 {
     "type": "photo",
     "title": "Word Lab",
@@ -550,9 +568,11 @@
     </a>
     <h3>Word Lab</h3>
     <p>A little Amalgamator for language. Assemble prefixes, roots, suffixes, and combining forms from a curated bank, propose a spelling and meaning, then test your hypothesis against a reference lexicon. Save each discovery with its ordered parts, notes, and evidence of whether the spelling is listed. An unlisted result invites further investigation rather than proving a word is new.</p>
-    <a href="https://kappter.github.io/word/word-lab.html" target="_blank" rel="noopener noreferrer" class="project-link">Launch Word Lab</a>
-    <a href="https://kappter.github.io/word/real-words.html" target="_blank" rel="noopener noreferrer" class="project-link">Play Real Words</a>
-    <a href="https://github.com/kappter/word" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/word/word-lab.html" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Launch Word Lab</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://kappter.github.io/word/real-words.html" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary"><span class="project-action-label">Play Real Words</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/word" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 <div class="project-card" id="kappsight-music">
@@ -561,10 +581,12 @@
     </a>
     <h3>KappSight Music Labs</h3>
     <p>Learn musical relationships instead of memorizing a bank of pictures. Root + Mode Lab generates 84 root-and-mode combinations across guitar and piano, while Chord Lab generates 84 root-and-quality pairs and 288 combinations including inversions. Choose Drop D or standard tuning, switch instruments without losing your question, reveal note names when helpful, and practice with dynamically generated voicings and multiple-choice feedback. The labs run locally in the browser without audio recordings or an account.</p>
-    <a href="https://kappter.github.io/KappType/KappSight/chords/" target="_blank" rel="noopener noreferrer" class="project-link">Launch Chord Lab</a>
-    <a href="https://kappter.github.io/KappType/KappSight/fretboard/" target="_blank" rel="noopener noreferrer" class="project-link">Root + Mode Lab</a>
-    <a href="https://kappter.github.io/KappType/KappSight/?set=music-theory-fundamentals" target="_blank" rel="noopener noreferrer" class="project-link">Music Theory Cards</a>
-    <a href="https://github.com/kappter/KappType/tree/main/KappSight" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/KappType/KappSight/chords/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Launch Chord Lab</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://kappter.github.io/KappType/KappSight/fretboard/" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary"><span class="project-action-label">Root + Mode Lab</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://kappter.github.io/KappType/KappSight/?set=music-theory-fundamentals" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary"><span class="project-action-label">Music Theory Cards</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/KappType/tree/main/KappSight" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 <div class="project-card" id="kappsight">
@@ -573,9 +595,11 @@
     </a>
     <h3>KappSight</h3>
     <p>Every student deserves to be known by name. KappSight began as a practical classroom challenge: learning student names at the beginning of a new semester. Part of the KappType and KappStudy suite, it combines focused photo study, multiple-choice quizzes, immediate feedback, and independent name mastery. Version 1.3 adds single-file embedded photo CSVs, progressive next-letter assistance, public study-set links, and a topic-based AI prompt builder while preserving direct Focus CSV import. Photos and roster data are processed locally in the browser, without uploads or facial recognition.</p>
-    <a href="https://kappter.github.io/KappType/KappSight/" target="_blank" rel="noopener noreferrer" class="project-link">Launch KappSight</a>
-    <a href="https://kappter.github.io/KappType/KappSight/?set=studio-equipment" target="_blank" rel="noopener noreferrer" class="project-link">Studio Equipment</a>
-    <a href="https://github.com/kappter/KappType/tree/main/KappSight" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/KappType/KappSight/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Launch KappSight</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://kappter.github.io/KappType/KappSight/?set=studio-equipment" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary"><span class="project-action-label">Studio Equipment</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/KappType/tree/main/KappSight" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 <div class="project-card" id="glassdance">
@@ -584,8 +608,10 @@
     </a>
     <h3>Glass Dance</h3>
     <p>Born from a conversation about curriculum measurement and financial reconciliation, Glass Dance asks what happens when we observe human experience without manufacturing deficiencies. Two people independently map happiness and willingness onto virtual four-inch glass slides, then explore their evolving trajectories through time. An interactive prototype with animated sample moments, local recording, and a guiding principle: synchronization is not synonymous with connection.</p>
-    <a href="https://kappter.github.io/glassdance/" target="_blank" rel="noopener noreferrer" class="project-link">Launch Glass Dance</a>
-    <a href="https://github.com/kappter/glassdance" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/glassdance/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Launch Glass Dance</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/glassdance" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 
@@ -595,8 +621,10 @@
     </a>
     <h3>Amalgamator</h3>
     <p>Can we teach the conditions of discovery without prescribing what must be discovered? Reviving an earlier software experiment, Amalgamator invites people to investigate unexpected relationships between concepts, introduce additional ideas, record moments of conception, and preserve intellectual lineage. The current prototype supports independent exploration, with collaborative universes and shared discovery in development. Embrace the random. Investigate the relationship. Preserve the journey.</p>
-    <a href="https://kappter.github.io/amalgamate/" target="_blank" rel="noopener noreferrer" class="project-link">Launch Amalgamator</a>
-    <a href="https://github.com/kappter/amalgamate" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/amalgamate/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Launch Amalgamator</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/amalgamate" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 
@@ -608,8 +636,10 @@
     </a>
     <h3>One Letter Away</h3>
     <p>A dictionary-inspired wordplay lab built around a simple pleasure: one small written change can reveal a surprising jump in meaning. Paste text to discover letter additions, removals, replacements, moves, and other connections. Explore grouped findings, review dictionary senses, score the strongest contrasts, and collect clues—with the biggest reward for opposites.</p>
-    <a href="https://one-letter-away.kappter.chatgpt.site" target="_blank" rel="noopener noreferrer" class="project-link">Open One Letter Away</a>
-    <a href="https://github.com/kappter/oneletteraway" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://one-letter-away.kappter.chatgpt.site" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Open One Letter Away</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/oneletteraway" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 
@@ -619,8 +649,10 @@
     </a>
     <h3>Sky Arc</h3>
     <p>Born from a morning watching Jupiter and Mars above Salt Lake City, Sky Arc explores the journey from horizon to highest point and back again. This interactive prototype combines location controls, time travel, daily altitude profiles, and daylight shading to make time above the horizon visible. Planetary positions are currently illustrative while accurate astronomy calculations are in development.</p>
-    <a href="https://kappter.github.io/skyarc/" target="_blank" rel="noopener noreferrer" class="project-link">Explore Sky Arc</a>
-    <a href="https://github.com/kappter/skyarc" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/skyarc/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Explore Sky Arc</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/skyarc" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 <div class="project-card" id="where-are-we">
@@ -629,8 +661,10 @@
     </a>
     <h3>Where Are We?</h3>
     <p>A playful astronomy hub for exploring cosmic distances, scaling the solar system with familiar objects, and seeing how light-speed motion would look from Earth.</p>
-    <a href="https://kappter.github.io/wherearewe/" target="_blank" rel="noopener noreferrer" class="project-link">Explore Where Are We?</a>
-    <a href="https://github.com/kappter/wherearewe" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/wherearewe/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Explore Where Are We?</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/wherearewe" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 
@@ -640,8 +674,10 @@
     </a>
     <h3>Sun &amp; Moon at Light Speed</h3>
     <p>What would light speed actually look like in our sky? An interactive thought experiment places the Sun or Moon in an Earth-centered orbit at its familiar distance. Adjust the speed, switch to real time, and compare the body's current position with the light reaching Earth after its travel delay.</p>
-    <a href="https://kappter.github.io/sun-at-light-speed/" target="_blank" rel="noopener noreferrer" class="project-link">Explore the Simulation</a>
-    <a href="https://github.com/kappter/sun-at-light-speed" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+    <div class="project-actions">
+        <a href="https://kappter.github.io/sun-at-light-speed/" target="_blank" rel="noopener noreferrer" class="project-link project-link--primary"><span class="project-action-label">Explore the Simulation</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/sun-at-light-speed" target="_blank" rel="noopener noreferrer" class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 
@@ -664,12 +700,12 @@
         groups—all locally in the browser, without uploading student data.
     </p>
 
-    <a href="https://github.com/kappter/GroupMakerWeb"
+    <div class="project-actions">
+        <a href="https://github.com/kappter/GroupMakerWeb"
        target="_blank"
        rel="noopener noreferrer"
-       class="project-link">
-        View on GitHub
-    </a>
+       class="project-link project-link--primary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 		
 				<div class="project-card">
@@ -678,7 +714,9 @@
                     </a>
                     <h3>PulseTap</h3>
                     <p>PulseTap is a pocket-friendly musical interface for people who hear ideas while walking. Tap, sway, move, and capture scale-based musical phrases before they disappear.</p>
-                    <a href="https://github.com/kappter/PulseTap" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/PulseTap" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>     
 
 					
@@ -688,7 +726,9 @@
                     </a>
                     <h3>GPA Calculator</h3>
                     <p>Maybe as a freshman who just had a rough first year, you’re probably feeling stressed about your GPA and wondering if you can still hit a 3.5 or even a 3.2 by the time you’re a senior. Let’s break down the EstimateYourGrade app in a way that’s super clear and hopeful, focusing on how it can help you figure out if those goals are possible.</p>
-                    <a href="https://github.com/kappter/estimateyourgrade" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/estimateyourgrade" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>      
 					
                <div class="project-card">
@@ -709,17 +749,14 @@
         exploration directly to practical song construction.
     </p>
 
-    <a href="https://kappter.github.io/SongMaker/"
+    <div class="project-actions">
+        <a href="https://kappter.github.io/SongMaker/"
        target="_blank"
-       class="project-link">
-        Open SongMaker
-    </a>
-
-    <a href="https://github.com/kappter/SongMaker"
+       class="project-link project-link--primary" rel="noopener noreferrer"><span class="project-action-label">Open SongMaker</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/SongMaker"
        target="_blank"
-       class="project-link">
-        View on GitHub
-    </a>
+       class="project-link project-link--secondary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 <div class="project-card">
@@ -740,17 +777,14 @@
         determination of plagiarism or intent.
     </p>
 
-    <a href="https://kappter.github.io/file-duplication-detector/"
+    <div class="project-actions">
+        <a href="https://kappter.github.io/file-duplication-detector/"
        target="_blank"
-       class="project-link">
-        Open Analyzer
-    </a>
-
-    <a href="https://github.com/kappter/file-duplication-detector"
+       class="project-link project-link--primary" rel="noopener noreferrer"><span class="project-action-label">Open Analyzer</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/file-duplication-detector"
        target="_blank"
-       class="project-link">
-        View on GitHub
-    </a>
+       class="project-link project-link--secondary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 					
                 <div class="project-card">
@@ -758,7 +792,9 @@
                         <img src="https://github.com/kappter/portfolio/blob/main/images/rand.png?raw=true" alt="Random Calc"> </a>
                     <h3>Random Visualizer</h3>
                     <p>Live Random Calculator is an interactive educational web application for computer science and game development. It compares 14 random number generation methods—from Pi digits and LCGs to PCG, Perlin noise, Sobol sequences, and cryptographic sources—using real-time visualizations, multi-base support (2–16), adjustable speeds, and built-in statistical analysis to help students understand randomness quality.</p>
-                    <a href="https://github.com/kappter/random" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/random" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 					
 				<div class="project-card">
@@ -786,19 +822,16 @@
         understanding.
     </p>
 
-    <a href="https://kappter.github.io/InBTween/"
+    <div class="project-actions">
+        <a href="https://kappter.github.io/InBTween/"
        target="_blank"
        rel="noopener noreferrer"
-       class="project-link">
-        Open InBetween
-    </a>
-
-    <a href="https://github.com/kappter/InBTween"
+       class="project-link project-link--primary"><span class="project-action-label">Open InBetween</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/InBTween"
        target="_blank"
        rel="noopener noreferrer"
-       class="project-link">
-        View on GitHub
-    </a>
+       class="project-link project-link--secondary project-link--repo"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 					
 				<div class="project-card">
@@ -812,11 +845,11 @@
         Synthesis Log is a multi-stage circular reflection tool designed to help you discover connections where none seemed to exist before. By rotating terms through two to five stages of deepening reflection—from historical context through concrete analysis to conceptual amalgamation and actionable motion—you build a perpetual spiral of insight that compounds over time. Each day introduces new terms while earlier ones mature through successive stages, creating an intricate web of associations that reveals the hidden architecture linking disparate concepts. This is more than a journaling app; it's a deliberate practice in spiraling out, in widening your aperture to see how music theory connects to motion verbs, how philosophy interweaves with biology, how your own thoughts form bridges across domains that conventional thinking keeps separate. The ultimate vision extends beyond personal reflection to a shared space where you can browse the spirals of others, witnessing how different minds weave their own paths through the same conceptual landscape, each journey unique yet resonant, each connection an invitation to see the world through new eyes.
     </p>
 
-    <a href="https://kappter.github.io/SynthesisLog/tools/report/"
+    <div class="project-actions">
+        <a href="https://kappter.github.io/SynthesisLog/tools/report/"
        target="_blank"
-       class="project-link">
-        Reports
-    </a>
+       class="project-link project-link--primary" rel="noopener noreferrer"><span class="project-action-label">Reports</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 					
 				<div class="project-card">
@@ -830,11 +863,11 @@
         The Vocabulary Quiz System is an interactive web application designed to empower students to master vocabulary terms and definitions across various subjects. Tailored for educational environments, it offers a dynamic, accessible interface for students to take quizzes and for teachers to manage vocabulary sets. Themed with school colors and packed with features like a quiz timer, dynamic titles, and detailed reports, this app enhances learning and engagement.
     </p>
 
-    <a href="https://github.com/kappter/KappType"
+    <div class="project-actions">
+        <a href="https://github.com/kappter/KappType"
        target="_blank"
-       class="project-link">
-        View on GitHub
-    </a>
+       class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 
 				<div class="project-card">
@@ -843,7 +876,9 @@
                     </a>
                     <h3>LoveSync</h3>
                     <p>LoveSync is a mobile-first, interactive web app that reimagines Gary Chapman's The 5 Love Languages® as a dynamic self-evaluation tool. Users rate their preferences for receiving and giving love across five categories—Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch—using intuitive 1-10 sliders for each mode. </p>
-                    <a href="https://github.com/kappter/LoveSync" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/LoveSync" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>  	
 							
 				<div class="project-card">
@@ -852,7 +887,9 @@
                     </a>
                     <h3>BlockTime</h3>
                     <p>BlockTime is a minimalist web app designed to help users, particularly students, manage their weekly time allocation. Inspired by a Lego-based time management concept, it allows users to create custom categories, assign colors, and "drop" blocks into a 7-day grid (Monday to Sunday) to represent time spent on activities. Each block shows its category and time range (e.g., "Sleep: 8:00-8:30 PM"), with time labels (12AM, 6AM, 12PM, 6PM) integrated into the grid. Running totals for categories and the week are displayed below the grid. Users can copy days, save/apply day types (e.g., Work, Weekend), save/load schedules as JSON, and undo actions. The app supports time resolutions (15, 30, or 60 minutes) and generates a report with a summary, table, and pie chart, downloadable as a PDF. It’s optimized for desktop and mobile with a touch-friendly, simple design. </p>
-                    <a href="https://github.com/kappter/blocktime" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/blocktime" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>  
 					
 				<div class="project-card">
@@ -861,7 +898,9 @@
                     </a>
                     <h3>FretFlow</h3>
                     <p>A web application that visualizes MIDI files in real-time on both a guitar fretboard and piano roll. This project merges MIDI visualization functionality from FretFlow with the design aesthetic of musicTheory.</p>
-                    <a href="https://github.com/kappter/FretFlow/tree/main/test" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/FretFlow/tree/main/test" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>  
 					
 				<div class="project-card">
@@ -883,17 +922,14 @@
         theory exploration into a practical songwriting workflow.
     </p>
 
-    <a href="https://kappter.github.io/musicTheory/#/journey"
+    <div class="project-actions">
+        <a href="https://kappter.github.io/musicTheory/#/journey"
        target="_blank"
-       class="project-link">
-        Open Journey
-    </a>
-
-    <a href="https://github.com/kappter/musicTheory"
+       class="project-link project-link--primary" rel="noopener noreferrer"><span class="project-action-label">Open Journey</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kappter/musicTheory"
        target="_blank"
-       class="project-link">
-        View on GitHub
-    </a>
+       class="project-link project-link--secondary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
 </div>
 		
 					
@@ -903,7 +939,9 @@
                     </a>
                     <h3>Payday Planner</h3>
                     <p>Payday Planner is a simple web app that helps you manage your monthly bills by calculating the total amount needed in your checking account until your next payday (assumed to be the 1st or 15th of each month). Upload a CSV file with your bills, and the app will display the next payday, the total amount required for bills due before then, and a detailed list of those bills. </p>
-                    <a href="https://github.com/kappter/paydayplanner" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/paydayplanner" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>  
 					
 				<div class="project-card">
@@ -912,7 +950,9 @@
                     </a>
                     <h3>SlideCraft</h3>
                     <p>SlideCraft is a web-based application designed for high school students and educators to create interactive, presentation-style process guides from a CSV file. Users can upload a CSV containing process steps, select from predefined processes, view them in a full-screen, clickable interface (optimized for phones and projectors), choose between Light and Dark themes, and complete a random multiple-choice quiz. The app tracks the time taken and allows users to upload a photo of their process results, generating a PDF report suitable for submission to Canvas or other learning management systems.</p>
-                    <a href="https://github.com/kappter/slidecraft" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/slidecraft" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>                  
                     
                 <div class="project-card">
@@ -921,7 +961,9 @@
                     </a>
                     <h3>Untethered Day</h3>
                     <p>Work in progress: The Consciousness Flow Tracker is a web-based application designed to help you map and visualize how your awareness and consciousness shift throughout the day based on your activities. Inspired by concepts from The Untethered Soul by Michael Singer, the app allows you to input daily activities, adjust their intensity (normal or excess), and see an animated pie chart representing the distribution of consciousness across systems like mind, body, heart, senses, and rest. The goal is to promote self-awareness and encourage a balanced lifestyle.</p>
-                    <a href="https://github.com/kappter/untethered-day" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/untethered-day" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>       
 
                 <div class="project-card">
@@ -930,7 +972,9 @@
                     </a>
                     <h3>GameScore Pro</h3>
                     <p>GameScore Pro transforms any gathering into a seamless scoring experience. Whether you're playing cards with family, hosting a golf tournament, or running a board game night, GameScore Pro keeps everyone connected and engaged with real-time score tracking that works across all devices.</p>
-                    <a href="https://github.com/kappter/kappscore" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/kappscore" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>       
 
                 <div class="project-card">
@@ -939,7 +983,9 @@
                     </a>
                     <h3>LinkCipher</h3>
                     <p>LinkCipher is a web-based app that helps users discover compatibility in relationships—whether romantic, professional, familial, or otherwise—through a unique, privacy-focused approach. By taking an adaptive survey, users generate a cryptic code that encapsulates their core values and life experiences. Share this code with another person to reveal links, disconnects, and caveats, presented in engaging visualizations like bar charts, Venn diagrams, or vertical lines. No data is stored, ensuring complete privacy.</p>
-                    <a href="https://github.com/kappter/LinkCipher" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/LinkCipher" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -948,7 +994,9 @@
                     </a>
                     <h3>Mastery Signature</h3>
                     <p>Work in progress - Mastery Signature is a dynamic web app designed to help you visualize and track your journey toward mastery in any discipline. By answering a series of questions about the time you’ve invested and the challenges you’ve faced across seven levels of mastery—from initial exposure to innovation—you’ll create a unique "mastery signature."</p>
-                    <a href="https://github.com/kappter/masterysignature" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/masterysignature" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                  <div class="project-card">
@@ -957,7 +1005,9 @@
                     </a>
                     <h3>CharacterCraft</h3>
                     <p>CharacterCraft is a web-based tool inspired by The Writer's Digest Sourcebook for Building Believable Characters by Marc McCutcheon. It helps writers, educators, and storytellers create and manage detailed, believable characters through randomization, trait assignment, and bio generation. The app features a responsive interface with dark mode, exportable HTML reports, and an interactive Trait Bubbles screen with category filtering for dynamic character development.</p>
-                    <a href="https://github.com/kappter/CharacterCraft" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/CharacterCraft" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -966,7 +1016,9 @@
                     </a>
                     <h3>Adaptive Testing</h3>
                     <p>This is a web-based adaptive assessment to help high school students determine their best fit for yearbook staff roles (Leadership, Photography, Design, Sidebar, Journalist, Page Finisher).</p>
-                    <a href="https://github.com/kappter/adaptivetesting/grok" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/adaptivetesting/grok" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>       
                     
                 <div class="project-card">
@@ -975,7 +1027,9 @@
                     </a>
                     <h3>RGB Color Visualizer</h3>
                     <p>The 24Bit RGB Color Visualizer is an interactive web application designed to help users understand and experiment with 24-bit RGB color values. It provides a hands-on way to manipulate the individual bits of the Red, Green, and Blue color channels (8 bits each, totaling 24 bits) to create colors. The app displays the decimal and hexadecimal values for each channel, the combined RGB and hex values, and a visual preview of the resulting color.</p>
-                    <a href="https://github.com/kappter/rgbcolorvis" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/rgbcolorvis" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
                     
                 <div class="project-card">
@@ -984,7 +1038,9 @@
                     </a>
                     <h3>PageVis</h3>
                     <p>PageVis is a web-based tool designed to help users create and visualize webpage layouts with customizable colors and content. It’s ideal for beginners learning HTML and CSS, offering a simple interface to design a page with sections (header, nav, content, footer, and accent), apply color schemes, edit content, and export as HTML and CSS. Exports use semantic HTML, include instructional comments, and provide sample content to guide new learners.</p>
-                    <a href="https://github.com/kappter/PageVis" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/PageVis" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
                     
                 <div class="project-card">
@@ -993,7 +1049,9 @@
                     </a>
                     <h3>PrintVis</h3>
                     <p>Work in progress - PrintVis is a web-based tool designed to help yearbook students and educators visualize and create two-page yearbook spreads (17" x 11", two 8.5" x 11" pages side by side). It emphasizes a four-module "bullseye" design approach, where students can drag crosshairs to define the intersection of four quadrants and add content to each module using a toolbar. Each module can contain text, photo, and shape elements, with a title and a page number/label (e.g., “Page 1 - Senior Events”) anchoring the design. Built with a simple, intuitive interface, PrintVis bridges the design gap for beginners, making it ideal for high school yearbook classes.</p>
-                    <a href="https://github.com/kappter/PrintVis" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/PrintVis" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -1001,7 +1059,9 @@
                         <img src="https://github.com/kappter/portfolio/blob/main/images/logo2.png?raw=true" alt="Yearbook App"> </a>
                     <h3>Aquilian Tracker</h3>
                     <p>The Yearbook Staff Management App is a web-based tool designed to help Granite School District yearbook staff (up to 80 users) manage tasks and track time spent on projects, targeting approximately 57 hours per student per semester (with a 20% buffer, ~68 hours). Hosted at https://kappter.github.io/yearbook-staff-app/, it uses Google OAuth 2.0 for secure authentication restricted to @graniteschools.org domains and integrates with Google Sheets for task data storage.</p>
-                    <a href="https://github.com/kappter/yearbook-staff-app" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/yearbook-staff-app" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>    
 
                 <div class="project-card">
@@ -1010,7 +1070,9 @@
                     </a>
                     <h3>Benford's Law Analyzer</h3>
                     <p>This web application allows users to analyze text files (.txt) or images (.png, .jpg) containing numbers to check if the distribution of first digits (1-9) follows Benford's Law. It provides a live tally of first digits in a bar chart, a progress bar, and a final analysis to detect potential anomalies, which could indicate data manipulation or fraud.</p>
-                    <a href="https://github.com/kappter/benfordlaw" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/benfordlaw" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -1019,7 +1081,9 @@
                     </a>
                     <h3>Perfect10</h3>
                     <p>After a comedian quipped he'd never met a '10' and only encountered three '9s' in his life, I was left pondering: What even is a 10? A year of single-life soul-searching later, I built the Perfect 10 Evaluator—a tongue-in-cheek, code-driven quest to quantify the unquantifiable. Whether you're sizing up a roommate, significant other, or even your mom, this tool playfully crunches the numbers on compatibility, charm, and that elusive '10' factor. Spoiler: It’s less about finding perfection and more about laughing at the absurdity of trying.</p>
-                    <a href="https://github.com/kappter/perfect10" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/perfect10" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                   <div class="project-card">
@@ -1028,7 +1092,9 @@
                     </a>
                     <h3>Numbers</h3>
                     <p>Dive into the numerical cosmos with "1001 Integers: Divisors & More," a sleek, canvas-powered web app that transforms integers from 0 to 1001 into a playground of mathematical wizardry! This interactive gem lets you surf the number line with click-and-drag ease, uncovering divisors, prime factors, and base conversions while spotlighting Fibonacci, Catalan, and Bell numbers with vibrant visual flair—perfect for math enthusiasts and curious coders alike!</p>
-                    <a href="https://github.com/kappter/numbers" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/numbers" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -1037,7 +1103,9 @@
                     </a>
                     <h3>PairPal</h3>
                     <p>PairPal is an interactive web app that explores personality pairings, offering insights into compatibility, potential challenges, and actionable advice. With a sleek interface and a new mode selector, users can switch between different datasets and personality acronyms to explore diverse pairing dynamics.</p>
-                    <a href="https://github.com/kappter/pairpal/tree/main" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/pairpal/tree/main" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -1046,7 +1114,9 @@
                     </a>
                     <h3>WordMaker</h3>
                     <p>This web application generates fictional words based on selected word structures (like Prefix-Root-Suffix) and themes. It combines real prefixes, roots, and suffixes to create new, plausible-sounding words along with their potential definitions.</p>
-                    <a href="https://github.com/kappter/word" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/word" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>  
 
 		        <div class="project-card">
@@ -1055,7 +1125,9 @@
                     </a>
                     <h3>FileEz</h3>
                     <p>A web-based tool for analyzing file structures, designed for educational purposes. Upload files to visualize their binary content, metadata, and sections, with features to explore file name and extension storage, hex data, and encryption.</p>
-                    <a href="https://github.com/kappter/fileez" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/fileez" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 
@@ -1066,7 +1138,9 @@
                     </a>
                     <h3>MealPlan</h3>
                     <p>This is a simple web-based application that helps you randomize full meal ideas, including an appetizer, an entree, and a side dish. You can also filter entree suggestions based on specific ingredients you have on hand. It features a modern, responsive design with a light/dark mode toggle.</p>
-                    <a href="https://github.com/kappter/mealplan" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/mealplan" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 
                 <div class="project-card">
@@ -1075,7 +1149,9 @@
                     </a>
                     <h3>Amalgamator</h3>
                     <p>Very much a work in progress with HUGELY ambitious goals. Lemme know if you are a database person, hehe. A utility for combining and processing various data types.</p>
-                    <a href="https://github.com/kappter/amalgamator" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/amalgamator" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 					
 				<!--
@@ -1096,7 +1172,9 @@
                     </a>
                     <h3>ToneTally</h3>
                     <p>Interactive guitar-piano visualizer with mode analysis and note frequency tally for music like Toccata and Fugue.</p>
-                    <a href="https://github.com/kappter/ToneTally" target="_blank" class="project-link">View on GitHub</a>
+                    <div class="project-actions">
+        <a href="https://github.com/kappter/ToneTally" target="_blank" class="project-link project-link--primary project-link--repo" rel="noopener noreferrer"><span class="project-action-label">View on GitHub</span><span class="project-action-icon" aria-hidden="true">↗</span></a>
+    </div>
                 </div>
 	
             </div>
